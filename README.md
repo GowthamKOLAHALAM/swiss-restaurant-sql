@@ -34,3 +34,7 @@ Every row in the database names its public source. Forecasts and actuals are kep
 1. Add monthly overnight stays by region for 2023-2026.
 2. Add an official restaurant price index to separate price from volume.
 3. Build a 3-page Power BI report from the same tables.
+
+## Review project (added 30 Dec 2026)
+
+SQL project built from public Google Maps reviews of six Vevey-area restaurants (counts only, codes R1 to R6): see [README_review_project.md](README_review_project.md). Files: `10_schema_and_data.sql`, `20_views.sql`, `30_queries.sql`. Not a survey; read the limits in that file before using any number.
